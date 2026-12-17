@@ -1,0 +1,75 @@
+{
+  "assets": [
+    {
+      "name": "BOND",
+      "price": "4"
+    },
+    {
+      "name": "GOLD",
+      "price": "10"
+    }
+  ],
+  "events": [],
+  "vaults": [
+    {
+      "name": "A",
+      "bands": [
+        {
+          "name": "equity",
+          "face": null,
+          "event": null
+        }
+      ],
+      "ceiling": "1000"
+    },
+    {
+      "name": "B",
+      "bands": [
+        {
+          "name": "equity",
+          "face": null,
+          "event": null
+        }
+      ],
+      "ceiling": "1000"
+    }
+  ],
+  "primitives": [
+    {
+      "name": "p1",
+      "owner": "A",
+      "asset": "GOLD",
+      "kind": "spot",
+      "units": "1",
+      "strike": "0",
+      "available_day": 0,
+      "recovery": "1"
+    },
+    {
+      "name": "p2",
+      "owner": "B",
+      "asset": "BOND",
+      "kind": "spot",
+      "units": "1",
+      "strike": "0",
+      "available_day": 7,
+      "recovery": "3/4"
+    }
+  ],
+  "stakes": [
+    {
+      "name": "A-B-equity",
+      "owner": "A",
+      "issuer": "B",
+      "band": "equity",
+      "share": "1/2"
+    },
+    {
+      "name": "B-A-equity",
+      "owner": "B",
+      "issuer": "A",
+      "band": "equity",
+      "share": "1/4"
+    }
+  ]
+}

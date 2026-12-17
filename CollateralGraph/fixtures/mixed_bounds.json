@@ -1,0 +1,62 @@
+{
+  "assets": [
+    {
+      "name": "CASH",
+      "price": "1"
+    }
+  ],
+  "events": [],
+  "vaults": [
+    {
+      "name": "A",
+      "bands": [
+        {
+          "name": "senior",
+          "face": "10",
+          "event": null
+        },
+        {
+          "name": "equity",
+          "face": null,
+          "event": null
+        }
+      ],
+      "ceiling": "10"
+    },
+    {
+      "name": "B",
+      "bands": [
+        {
+          "name": "equity",
+          "face": null,
+          "event": null
+        }
+      ],
+      "ceiling": "5"
+    }
+  ],
+  "primitives": [],
+  "stakes": [
+    {
+      "name": "A-A-senior",
+      "owner": "A",
+      "issuer": "A",
+      "band": "senior",
+      "share": "1/2"
+    },
+    {
+      "name": "A-B-equity",
+      "owner": "A",
+      "issuer": "B",
+      "band": "equity",
+      "share": "1"
+    },
+    {
+      "name": "B-A-senior",
+      "owner": "B",
+      "issuer": "A",
+      "band": "senior",
+      "share": "1/2"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "assets": [
+    {
+      "name": "INDEX",
+      "price": "10"
+    }
+  ],
+  "events": [],
+  "vaults": [
+    {
+      "name": "A",
+      "bands": [
+        {
+          "name": "equity",
+          "face": null,
+          "event": null
+        }
+      ],
+      "ceiling": "1000"
+    }
+  ],
+  "primitives": [
+    {
+      "name": "call",
+      "owner": "A",
+      "asset": "INDEX",
+      "kind": "call",
+      "units": "3",
+      "strike": "9",
+      "available_day": 0,
+      "recovery": "1"
+    },
+    {
+      "name": "loan",
+      "owner": "A",
+      "asset": "INDEX",
+      "kind": "loan",
+      "units": "2",
+      "strike": "8",
+      "available_day": 0,
+      "recovery": "1"
+    },
+    {
+      "name": "put",
+      "owner": "A",
+      "asset": "INDEX",
+      "kind": "put",
+      "units": "4",
+      "strike": "12",
+      "available_day": 0,
+      "recovery": "1"
+    }
+  ],
+  "stakes": []
+}

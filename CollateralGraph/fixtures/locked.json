@@ -1,0 +1,68 @@
+{
+  "assets": [
+    {
+      "name": "FAST",
+      "price": "1"
+    },
+    {
+      "name": "SLOW",
+      "price": "1"
+    }
+  ],
+  "events": [],
+  "vaults": [
+    {
+      "name": "Feeder",
+      "bands": [
+        {
+          "name": "equity",
+          "face": null,
+          "event": null
+        }
+      ],
+      "ceiling": "1000"
+    },
+    {
+      "name": "Pool",
+      "bands": [
+        {
+          "name": "equity",
+          "face": null,
+          "event": null
+        }
+      ],
+      "ceiling": "1000"
+    }
+  ],
+  "primitives": [
+    {
+      "name": "cash",
+      "owner": "Pool",
+      "asset": "FAST",
+      "kind": "spot",
+      "units": "2",
+      "strike": "0",
+      "available_day": 0,
+      "recovery": "1"
+    },
+    {
+      "name": "escrow",
+      "owner": "Pool",
+      "asset": "SLOW",
+      "kind": "spot",
+      "units": "98",
+      "strike": "0",
+      "available_day": 30,
+      "recovery": "3/4"
+    }
+  ],
+  "stakes": [
+    {
+      "name": "Feeder-Pool-equity",
+      "owner": "Feeder",
+      "issuer": "Pool",
+      "band": "equity",
+      "share": "1/2"
+    }
+  ]
+}

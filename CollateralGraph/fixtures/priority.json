@@ -1,0 +1,71 @@
+{
+  "assets": [
+    {
+      "name": "BOND",
+      "price": "8"
+    }
+  ],
+  "events": [
+    "default"
+  ],
+  "vaults": [
+    {
+      "name": "Fund",
+      "bands": [
+        {
+          "name": "equity",
+          "face": null,
+          "event": null
+        }
+      ],
+      "ceiling": "1000"
+    },
+    {
+      "name": "Issuer",
+      "bands": [
+        {
+          "name": "penalty",
+          "face": "5",
+          "event": "default"
+        },
+        {
+          "name": "senior",
+          "face": "6",
+          "event": null
+        },
+        {
+          "name": "junior",
+          "face": "4",
+          "event": null
+        },
+        {
+          "name": "equity",
+          "face": null,
+          "event": null
+        }
+      ],
+      "ceiling": "1000"
+    }
+  ],
+  "primitives": [
+    {
+      "name": "collateral",
+      "owner": "Issuer",
+      "asset": "BOND",
+      "kind": "spot",
+      "units": "1",
+      "strike": "0",
+      "available_day": 0,
+      "recovery": "1"
+    }
+  ],
+  "stakes": [
+    {
+      "name": "Fund-Issuer-senior",
+      "owner": "Fund",
+      "issuer": "Issuer",
+      "band": "senior",
+      "share": "1/2"
+    }
+  ]
+}
